@@ -2,63 +2,64 @@
 free download of the book "$1society" from CannonDaKing in 60 languages / 
 all files are permanently and decentrally stored on IPFS / 
 choose your language below to open or download the book directly via IPFS gateway / 
-CannonDaKing_$1society_English.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeie4otkvx7qwybsn7zu6xs6757g6qmtbbkqrwarsx7hp3vnzngzskm / 
-CannonDaKing_$1society_Esperanto.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiecnxwf3n6jzl2l6ypqsnu4gtnxoqq5q6xkmqst4ls4qx7j7kthi4 / 
-CannonDaKing_$1society_Deutsch.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeic3mkl732dwvveddq7cye2ff4pkgfjg5wsrx64ekk4tlfgu3n66j4 / 
-CannonDaKing_$1society_粵語.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeieigtbumpixa5lofiez3ufzvnfvwicrgmw63ahhrtoqria563jqky / 
-CannonDaKing_$1society_普通话.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeifmvnrt2pqscxsqwnkjgwhldvb5hudyw6sssy6me2scaawf4npbkq / 
-CannonDaKing_$1society_日本語.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeigdi3yjryzogeibdqxw2r6fwihf7bmfhiwmnf7gojsyhfqgto34ky / 
-CannonDaKing_$1society_한국어.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeibaxmsk6fvx6luvtu5mbdtn4euxdutrm7mjrapqesfpxkjiufznu4 / 
-CannonDaKing_$1society_ဗမာ.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeieyg4dpegejwfv64zbtuvtqgeurbjgm2gqv24hspdp3kmy7esclne / 
-CannonDaKing_$1society_ไทย.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiaalrwf4n6a6qwk4buysxsk7jd56me4agnjbjhd52e6qpb446qiqa / 
-CannonDaKing_$1society_ਪੰਜਾਬੀ.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeifcyzvyhfwvdfdxi7dbrxk7b2wyj37gibtjhe6sn25aqnavku643m / 
-CannonDaKing_$1society_বাংলা.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeibac2yairzqk34xjvcpuyh32tsvnv3c5mhs5tqkrzrvfcnro7w5je / 
-CannonDaKing_$1society_हिंदी.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiejljuyau6nnb7wesmntufx7c5khhfmbivbl6jjxro3vnvqwrpzay / 
-CannonDaKing_$1society_संस्कृत.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeifptl6zemx5qkiaist4xqtdgv52pprnrj7mur53kotdlgyicehs2q / 
-CannonDaKing_$1society_नेपाली.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeihojyq7e2dberds37fjdr73rdetcmx6t2o6fqxm3ex3j2rmjn25wu / 
-CannonDaKing_$1society_پارسی.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeigtalwcyvnjnlgzlgpflbiz4fpr2z5jcxd3gfrfidltps3iiu2464 / 
-CannonDaKing_$1society_עברית.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeicfyxjitrv2zr4ao5tqorcmtrtt7vvxz6rjbxdjnhy76kidml2ada / 
-CannonDaKing_$1society_Українська.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeicqtveubadukj4hxv6np2wmis7h7nqiif6l6iam2iiwjdmbg7uekm / 
-CannonDaKing_$1society_Српски.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiexcro5k53u4ddt6eiereerfqu7vc47fomk6xnj23a6ggimtuvomu / 
-CannonDaKing_$1society_Русский.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiezgzdmhq6xmfq57v4b33auilevrspwvy3gzixkgov54asemoj67q / 
-CannonDaKing_$1society_па-беларуску.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeihqk5t5vcljpqurshtgfv6hd6ftqykh4mkij735jl42w36zlwq7gi / 
-CannonDaKing_$1society_Македонски.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeifwejw6dy5o4hmtw7edt2b2vv4vzs4h654p5zeaozs37rz5aurjr4 / 
-CannonDaKing_$1society_Қазақша.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeihue4jfx6c6monpm4v3pvfeq4rxbntgb7bkixdrv747egkqydz45a / 
-CannonDaKing_$1society_Ελληνικά.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeib73uqidjhkl7g7e7ammsktv5rtdsx62cyfzolj47ubi7rxdupqbi / 
-CannonDaKing_$1society_Xitsonga.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeieqkaajacucjwjwuhhqn3hjy7antykeqtz2owi5xj44jznepslere / 
-CannonDaKing_$1society_Türkçe.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeid5i7rd5saarr6tfcwufi5grroz2fitnnymmhiwpyilpq2upfhse4 / 
-CannonDaKing_$1society_Tiếng Việt.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiahmjgu7offfnn26y5y3h5actm72rspjrcf3vudzs3achqtlfou5m / 
-CannonDaKing_$1society_Tagalog.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeicd6zvep5cdtwzsckfcehk4pouqads4kkz4sfqiydafuhkmr2wc3q / 
-CannonDaKing_$1society_Svenska.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeid6xhzm7i7cgpus3sq2x4fp65msdkqi2oskxt4ntla7qzxwlrfxvy / 
-CannonDaKing_$1society_Suomi.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeibmchyh5rxzfk4xdoe3palcrs56qd236sj4dew4lf735dzz3lup2i / 
-CannonDaKing_$1society_Shqiptar.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeicgajonkkpzqjvu5x3pishkq7png7fdqxpgueg4hcby47twclt5ra / 
-CannonDaKing_$1society_Română.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeifo6uwh3wet3xjchrm5c7vxzdqzsfe6l64b35cumzxby4vv43hhja / 
-CannonDaKing_$1society_Português.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiapcxeevr5kyjdydiptksezyj5t2cajke5ldyyskmpchogpxqc6ba / 
-CannonDaKing_$1society_polski.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeibrzmk2pgu423asno4q7juntmz3c4c3xn3m3hv34e353liht4llvi / 
-CannonDaKing_$1society_Norsk.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeifk6xxjieg2twafgnfh6z2kd6uznejur2v73fcfxwf7sxzzcazylq / 
-CannonDaKing_$1society_Nederlands.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeie6qyvfejeaedpunqaxklnwq555pndqfqn32wgg3xinnae25762g4 / 
-CannonDaKing_$1society_Melayu.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeic6m3ommqnuav7yz57cunwkaduse4n5nszpub2lh2jgfpvtlo2gue / 
-CannonDaKing_$1society_Māori.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeicmlweyr674r56cr2a2lveu2zgjrbgxfu3mkwedi2ui3o2nucyvbq / 
-CannonDaKing_$1society_Magyar.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeict6ecm7pn6a7in6mjry6o2qjpac47hhuvg6gal6dirj7znaxnv7q / 
-CannonDaKing_$1society_Lietuvių.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiedejgekfx5ygszhmanc4qhouj5atkup2foiz3nbgt7yqe5pdvviu / 
-CannonDaKing_$1society_latviešu valoda.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeih5tj7ty2tykv2chzv7yz6pbfn43yzgxabw4h6k5shq3qpzlcazsq / 
-CannonDaKing_$1society_Latine.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeia7bkzkzxb4dl2d74ivf5oa2226uwbaz3j5pki47ygmsnwfzkj73m / 
-CannonDaKing_$1society_Kreyòl Ayisyen.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeifz37itcyp76xffzgwlbmsacezzvqma7cbb72pxqgvnxhvbd7lyo4 / 
-CannonDaKing_$1society_Kiswahili.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeigwvechl72kbqzuudgejrwcriu23uet7s7spa5g4k7gywz6yyx5nq / 
-CannonDaKing_$1society_Jawa.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeieyuldg7tqssy3q4yuifphxuqj3qvmhgoqcykbp7ajdcprbgmrf24 / 
-CannonDaKing_$1society_Italiano.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeid6gbhojzm6id4w7rncstjel7235c5ccq6f47z3swc4hx5n33gkpy / 
-CannonDaKing_$1society_Íslenska.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeibduocdiwiyoaz3fpbfw2lxmc23jetlbcuwunx6tttvzarzn2te74 / 
-CannonDaKing_$1society_isiZulu.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeignezv7iwhuxay7nfv3zsz2s5zg3frodammgnmrz32cawxcu2kk6a / 
-CannonDaKing_$1society_Hrvat.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiaj325c5wtxxgp6geqkqwo32ozw4wqnzb2kghqepg3qknvnaiprmi / 
-CannonDaKing_$1society_Hausa.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeidi3qehepi5cuo2enn7fgp2xnf6cxr4hcxske4lor7bql3j7xx4ka / 
-CannonDaKing_$1society_Français.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeib3w7rb5ufzuy5zoertatxnkj2mnb35hgeidl7h4uhm57cygioanm / 
-CannonDaKing_$1society_Español.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiczqytrepuwxz36jhh5w57sijbuizxvj2dstdc4b3ltdyg3gct4ym / 
-CannonDaKing_$1society_eesti keel.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeifdlc24si27dhq54cxfofy2lhzl36ixc35ezti6rldbz5gj23rtu4 / 
-CannonDaKing_$1society_Dansk.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeigbszh56anfdk2wi2edwduhum37xeflk7ykhqxwgwtj77xsxaazve / 
-CannonDaKing_$1society_čeština.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeife434jmvgkgfbumqc7wsshbd2mb7noz5aqrcp6nqxi5vkwbxurnq / 
-CannonDaKing_$1society_Bosanski.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeifypvduradufcdpxya3nywhtxeynv5ty2hgpq3o4frybym6y32ope / 
-CannonDaKing_$1society_Basa Sunda.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeid23ksvzpqnglqlu6sdfbzashle7425t7z77zgrzt3rhtapvwdy2y / 
-CannonDaKing_$1society_Bahasa-Indonesia.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeigkm2gtchdtj5dnvsqekx6jk7uxfcm443leydt6rks7rlf2igzm6y / 
-CannonDaKing_$1society_Afrikaans.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeibjuqxs2cfmp6o3qhphaxonijevrfydjltucmpjuzgmohep2jpj4q / 
-CannonDaKing_$1society_ العربية.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeig2xslwu7wb3aemkv5ct4s7kkojfp5p5nbytug7vtsge3lge5gqua / 
-CannonDaKing_$1society_ اردو.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeifoq2ggj26d2qmgipiez5pebquoyooysmqkpngcho3fty4lmbpit4
+CannonDaKing_$1society_English.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeib22vsa5pk5nxh7u7ry65dqkyk3i6o7dtqbpsot4ukrsgqty5wgce / 
+CannonDaKing_$1society_Esperanto.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeihtphucsnjm6fd336lrrh3qzazdfawxkf6xs3hkyxvqacaxdb54ie / 
+CannonDaKing_$1society_Deutsch.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeicv73sxeoomq2q4hsnuwv4gfmxqjoop74c7g6d7jcmdh53sv6xs6u / 
+CannonDaKing_$1society_Afrikaans.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiglf4vlhmtxsxi45pa42s2gp7npoebpru2fovigfyboc27xnunxci / 
+CannonDaKing_$1society_Shqiptar.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeihtuo7afuixt7vck4chrsxelp4ggxsjqtvfy2623a7lgt7q7jcddu / 
+CannonDaKing_$1society_ العربية.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeifff4uyra2z4m4qkot6dqfvqqgquh3u4kraohfuwytjjt26iksblm / 
+CannonDaKing_$1society_па-беларуску.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeigxtnewv46ucbjxhtijx5ckxte52rximtwagrllrpqi6i5ayrcsg4 / 
+CannonDaKing_$1society_বাংলা.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeicgxwj4jczzxs3asgtyzv2k7yeyljoo5zijru4l5cpfycvwvcgmry / 
+CannonDaKing_$1society_ဗမာ.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiezistclexmim6wacltv5rb7s65nkzo7qix3dsbotvt2srv3iia7i / 
+CannonDaKing_$1society_Bosanski.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeige7x7jjujc6cbv2dfm2j5lbvjlgtnv6oejsibbd55vbcvvcb2dme / 
+CannonDaKing_$1society_普通话.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeibhxqr6en3yfpupqsq7rjthuj3ebjrbae7tjt5lzqllofpmv63jha / 
+CannonDaKing_$1society_Dansk.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeianq7x2wzy7cfxioc5s2liek3iawuc3s54qszrpzuin5oqq5dgs5e / 
+CannonDaKing_$1society_eesti keel.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeidjy5oo7fxct4yucp6ojnur4ga7aj3sizmvvbvt6h35mfgjmqlqz4 / 
+CannonDaKing_$1society_Suomi.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiagyhfcios4s4r7qbk4vlg5r263xr7nh4mqzjpzl6g47zqfmk3lne / 
+CannonDaKing_$1society_Français.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeid7ol3iptloazcxfnx5vcysljkhm44wcfyvbyumc746c4ti6wnwfa / 
+CannonDaKing_$1society_Ελληνικά.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeifdnsq7xuunpmhopkufgmwr7ectdkoj6ifl3pd27xlmdobwhxmela / 
+CannonDaKing_$1society_Kreyòl Ayisyen.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeidh2swjkefqmvh2ffwrfj3mfgaovl7p7emfrlbazbaupgmdkvfbei / 
+CannonDaKing_$1society_Hausa.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiht35hnovghzirokfx2s36boiulfpv46cl4tnh3fmh6lkvm3ozyjm / 
+CannonDaKing_$1society_עברית.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeifuiqxrr3fjegd4roukc2dnr6q53xfpq74blftsvvik24lw2xnkom / 
+CannonDaKing_$1society_हिंदी.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiduuqc224oflpnkha733o4cve3vpukbq3d4inw6peep43uca56wd4 / 
+CannonDaKing_$1society_Bahasa-Indonesia.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeihwusrd53wbd4mbezl4tlodsmquba44eyu3u4st4d4gortmdjjxdi / 
+CannonDaKing_$1society_Íslenska.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeie3vymvi6solwkwujwljvi3b2i6xrcscnwkmkqurwayyhsgn75k7m / 
+CannonDaKing_$1society_Italiano.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeia3da64vdtekcj6rd24v733dovmubgikviu6w3qa3g5qkzzuqqs2q / 
+CannonDaKing_$1society_日本語.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeifqccwfkmz6wczdkubd4z7ah6py3ryhaiobrbcqrbrdmyuhhpkrki / 
+CannonDaKing_$1society_Jawa.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeidxso3o7e5np2eidynplxmvnsnniigidmzcx23bsxwbxt3ognvjia / 
+CannonDaKing_$1society_粵語.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeidn3tew5vk5gjsoy7k724tikq6xshxuwk6zp4ddkquq6yiu3mmeqe / 
+CannonDaKing_$1society_Қазақша.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeigqu6hf6n3atsq4fb3ndykaomo5y5ju72wqtmcj2he6bkbg5k2jru / 
+CannonDaKing_$1society_한국어.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeifk6mlcfczhbjxvze5f6uhbyxhewgrfiqjm3gb4azcf5wa2fx23za / 
+CannonDaKing_$1society_Hrvat.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeidgz5vt2jxg6bnwrzjypmopb4hopikfwkthszpnpz2d2ubgkv2q44 / 
+CannonDaKing_$1society_Latine.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiaofa2vzg23t6gzhlzmhwct345pnmuktw7euhylq66j7dnitsx2re / 
+CannonDaKing_$1society_latviešu valoda.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeicykdijxhhrxp4iob3clk6d2m6oo3ouqaorcaxle47gki4cwfe334 / 
+CannonDaKing_$1society_Lietuvių.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeibsu5pynofovv4gle6kke443m7hk5tyr25jaufrnfsx3w2ubdfe4u / 
+CannonDaKing_$1society_Melayu.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeidlsqtmertlieirqjvbfevypqgbg6mwqwfqssgkiulq3fg5dbih3a / 
+CannonDaKing_$1society_Māori.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeibvvt53dubhabf4vzde67dwng5le26lcxxwelsbf7krisirf3ubqy / 
+CannonDaKing_$1society_Македонски.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeifva5phozxa2vhrnezdjjfxvo5j4qbassf33sw2nthklbnfhouoeu / 
+CannonDaKing_$1society_नेपाली.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiaiy45kcis3ffzhm64mfw3icranxagniyg2teo6rmconfliffzduu / 
+CannonDaKing_$1society_Nederlands.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiejgqe6pxqm743m6gvjmbsvv672qe5pxma3bnpjlf4atbltod6h4m / 
+CannonDaKing_$1society_Norsk.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeidejhmclhlcgdbyfjsvziqwckhhsl3xafuzbu3d5yabgzhwmq6yty / 
+CannonDaKing_$1society_ਪੰਜਾਬੀ.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeieouyrjigddrgsimjjcmi7xllrpa7qmh2fxugqgsew2yoy6b3ugjq / 
+CannonDaKing_$1society_پارسی.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeigr4zopt7bgc2nybdbpmtm43i6ztm72wg2icozr4w27ch56l7qwi4 / 
+CannonDaKing_$1society_polski.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeibxphjh2pnppgzsybpc2a2dc6y26eebgntmmqqx4gxffa4jcf3owe / 
+CannonDaKing_$1society_Português.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeihqebfmytgjj2ls227vpzuunzjd5m6jx7b32vjh6ofhubulsgsyhu / 
+CannonDaKing_$1society_Română.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeihwkiptxmszkill2cdtzvqoimxm62iwb4kia3mldrieiufnbyd4ta / 
+CannonDaKing_$1society_Русский.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiavcbxbyfc7kphgonupevwg4zg4vt3zlhd6b433juqgaijsv5hc7m / 
+CannonDaKing_$1society_संस्कृत.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeihtpzavehciaiufiuuqorz4thkisekyf2dubnc4bt6xaddp524miq / 
+CannonDaKing_$1society_Svenska.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiabllo4wwlgndknfh4yy2mmwtguviub2juw4c7toyyvtjtqj2lhfe / 
+CannonDaKing_$1society_Српски.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeihthu3b6f25dukooue7gplxs3dnktkb5jisdy3ad2pdyu6kzjfusm / 
+CannonDaKing_$1society_Español.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeidnevb4uwmqdaoupiiqazubi3qhdyrx2auvoccmfvbvy6q32jjf7q / 
+CannonDaKing_$1society_Basa Sunda.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeihe5cadzzddxybfqxxs3qelv2sdd3lmoqg4om65ig6jfwsjmjfipq / 
+CannonDaKing_$1society_Kiswahili.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeidfxfrnc7urrqiyskqsnxq73pnujeqivvi7p6rkq2msvgw5lwwgja / 
+CannonDaKing_$1society_Tagalog.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeie5x6mxdayhcvcw5jcz74hlj7klpa6ua43lxqiha5haislgm4tlzq / 
+CannonDaKing_$1society_ไทย.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeif7j32h7dwsuqmwbdxcune2r4qao2d4kdsh35gbjm6a3b6gmirqay / 
+CannonDaKing_$1society_čeština.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeidc3uguptmzga7wfuskzec5ko5qhfl2hh4ww3kcb3leh46f4wh76i / 
+CannonDaKing_$1society_Xitsonga.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeigkpvyas6ll2ssgdpffmemmfxztyssbrvgtxbpcachttoptf2ntgm / 
+CannonDaKing_$1society_Türkçe.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeidio2ukkvoef5q4lnntpd272ygeir57jwfogpsaehiairy445km7a / 
+CannonDaKing_$1society_Українська.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeidc5mlllkrpmfr5m6kna22ds4quw3vbi56jisesh2lj57xi7ic43y / 
+CannonDaKing_$1society_Magyar.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeighdcbzflcnogyhoanvyy3rgdr6i6divdfprmdwsfj5qqaonhriai / 
+CannonDaKing_$1society_ اردو.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeihoo5gt4d6hcpbnrv3gnlerxqn2eubjsiqcygh5kwrolrjarr5pn4 / 
+CannonDaKing_$1society_Tiếng Việt.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeiamzossaqhci6eezetnlxbxeryhihvlqdyopb7pyvddnqjqrfn6am / 
+CannonDaKing_$1society_isiZulu.pdf - https://aqua-junior-hornet-30.mypinata.cloud/ipfs/bafybeifqiqmweqi7p7ekyt3hhtoxuc2nelich6vu22fxuryvmpivt5sgga
+
